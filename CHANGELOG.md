@@ -2,6 +2,11 @@
 
 All notable changes to WhichAlt. Versions follow [semantic versioning](https://semver.org/): the last number for fixes, the middle one for new features, the first for big changes.
 
+## [1.6.1] - 2026-12-15
+
+### Changed
+- Updated for patch 12.1.7 (Interface 120107).
+
 ## [1.6.0] - 2026-11-02
 
 ### Added

@@ -586,7 +586,7 @@ loader:SetScript("OnEvent", function(self, _, name)
 	-- Older versions had one "Only Bind on Equip and Warbound items" option.
 	if ns.db.bindOnly == false then ns.db.showSoulbound = true end
 	ns.db.bindOnly = nil
-	-- 1.6.0's upgrade rules were replaced by top-2-stats rules in 1.6.1.
+	-- Test builds of 1.6.0 had other upgrade rules; drop any saved one.
 	local rules = { perfectAny = true, perfectCurrent = true, goodAny = true, usable = true }
 	if ns.db.upgradeRule and not rules[ns.db.upgradeRule] then ns.db.upgradeRule = nil end
 	for key, value in pairs(ns.DEFAULTS) do
