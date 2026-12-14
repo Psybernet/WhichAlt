@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: WhichAlt
 ## Notes: Shows which class and spec an item's secondary stats suit (stat priorities from Icy Veins, patch 12.1.5).
 ## Author: Martin Heine

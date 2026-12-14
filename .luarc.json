@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LuaLS/vscode-lua/master/setting/schema.json",
+  "runtime.version": "Lua 5.1",
+  "runtime.builtin": {
+    "io": "disable",
+    "os": "disable",
+    "package": "disable",
+    "debug": "disable"
+  },
+  "workspace.library": [
+    "C:/Dev/wow-api/Annotations/Core",
+    "C:/Dev/wow-api/Annotations/FrameXML"
+  ],
+  "workspace.checkThirdParty": false,
+  "workspace.preloadFileSize": 2000,
+  "workspace.ignoreDir": [
+    "tools",
+    "tests",
+    ".git",
+    "Fonts",
+    "Media",
+    "images",
+    "docs"
+  ],
+  "diagnostics.globals": [
+    "ADDONS",
+    "AddonList",
+    "ChatFrame1",
+    "DEFAULT_CHAT_FRAME",
+    "GameMenuButtonAddons",
+    "GameMenuFrame",
+    "LibStub",
+    "MenuUtil",
+    "RAID_CLASS_COLORS",
+    "ReloadUI",
+    "SLASH_WHICHALT1",
+    "SLASH_WHICHALT2",
+    "SOUNDKIT",
+    "STANDARD_TEXT_FONT",
+    "Settings",
+    "SlashCmdList",
+    "UISpecialFrames",
+    "WhichAltDB"
+  ]
+}

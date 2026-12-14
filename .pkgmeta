@@ -7,6 +7,8 @@ ignore:
   - images
   - tools
   - README.md
+  - deploy.ps1
+  - .luarc.json
 
 # Release notes on GitHub (and CurseForge) come from this file.
 manual-changelog:
