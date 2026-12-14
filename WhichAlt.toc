@@ -1,8 +1,8 @@
 ## Interface: 120107
 ## Title: WhichAlt
-## Notes: Shows which class and spec an item's secondary stats suit (stat priorities from Icy Veins, patch 12.1.5).
+## Notes: Shows which class and spec an item's secondary stats suit (stat priorities from Icy Veins, patch 12.1.7).
 ## Author: Martin Heine
-## Version: 1.6.1
+## Version: 1.6.2
 ## IconTexture: Interface\AddOns\WhichAlt\Media\WA
 ## SavedVariables: WhichAltDB
 

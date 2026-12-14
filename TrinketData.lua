@@ -2,7 +2,7 @@ local _, ns = ...
 
 -- Written by tools/update_trinkets.py. The Settings window compares the
 -- patch with the game's.
-ns.TrinketDataInfo = { source = "Icy Veins", patch = "12.1.5", updated = "2026-10-20" }
+ns.TrinketDataInfo = { source = "Icy Veins", patch = "12.1.7", updated = "2026-12-15" }
 
 --[[
 WhichAlt trinket ratings, from the Icy Veins "Best in Slot Gear" pages

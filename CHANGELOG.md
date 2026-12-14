@@ -2,6 +2,11 @@
 
 All notable changes to WhichAlt. Versions follow [semantic versioning](https://semver.org/): the last number for fixes, the middle one for new features, the first for big changes.
 
+## [1.6.2] - 2026-12-15
+
+### Changed
+- Data checked against Icy Veins for patch 12.1.7. Stat priorities, trinket ratings and weapons are unchanged, so the settings window no longer says the data is out of date.
+
 ## [1.6.1] - 2026-12-15
 
 ### Changed

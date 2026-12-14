@@ -2,7 +2,7 @@ local _, ns = ...
 
 -- Where this table came from. The weapons each spec uses were checked
 -- against the Icy Veins best-in-slot pages and their weapon FAQs.
-ns.WeaponDataInfo = { source = "Icy Veins", patch = "12.1.5", updated = "2026-10-26" }
+ns.WeaponDataInfo = { source = "Icy Veins", patch = "12.1.7", updated = "2026-12-15" }
 
 --[[
 WhichAlt weapon rules: which weapons, shields and off-hand items each spec

@@ -2,7 +2,7 @@ local _, ns = ...
 
 -- Where this table came from. Update it when you refresh the data;
 -- the Settings window compares the patch with the game's.
-ns.SpecDataInfo = { source = "Icy Veins", patch = "12.1.5", updated = "2026-10-20" }
+ns.SpecDataInfo = { source = "Icy Veins", patch = "12.1.7", updated = "2026-12-15" }
 
 --[[
 WhichAlt spec data. Edit the table below when stat priorities change.
@@ -34,7 +34,7 @@ How the tooltip uses it:
 
 If a line has a mistake, WhichAlt prints that line in chat on login.
 
-Source: Icy Veins stat priority widgets, patch 12.1.5 (October 2026).
+Source: Icy Veins stat priority widgets, patch 12.1.7 (checked December 2026).
 ]]
 
 ns.SpecText = [[
